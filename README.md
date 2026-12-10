@@ -1,2 +1,2 @@
 # ZYVORA
-Não o que posso a dizer 
+Global Digital Economy Platform
